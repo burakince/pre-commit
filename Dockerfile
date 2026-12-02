@@ -1,6 +1,6 @@
 FROM golang:1.27rc3-alpine AS foundation
 
-ARG HELM_DOCS_VERSION=v1.14.2
+ARG HELM_DOCS_VERSION=v1.15.1
 
 RUN GO111MODULE=on go install -v github.com/norwoodj/helm-docs/cmd/helm-docs@${HELM_DOCS_VERSION}
 
